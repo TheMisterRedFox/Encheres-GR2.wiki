@@ -2,5 +2,5 @@
 Celui-ci référencera certaines pages que vous pouvez trouver sur l'application.
 
 ## Pages
-- [Liste des ventes](https://github.com/TheMisterRedFox/Encheres-GR2/wiki/Ench%C3%A8res)
+- [Liste des ventes](https://github.com/TheMisterRedFox/Encheres-GR2/wiki/Liste-des-ventes)
 - [Page de connexion/inscription](https://github.com/TheMisterRedFox/Encheres-GR2/wiki/Page-de-connexion)
